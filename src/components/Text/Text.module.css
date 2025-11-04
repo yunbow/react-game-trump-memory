@@ -1,0 +1,27 @@
+.timer,
+.matches {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-shadow: var(--shadow-md);
+  color: var(--color-accent);
+}
+
+.completionTitle {
+  font-size: 1.5rem;
+  color: var(--color-accent);
+}
+
+.completionText {
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+}

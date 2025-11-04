@@ -1,0 +1,14 @@
+.resetBtn {
+  background: var(--color-destructive);
+  color: var(--color-destructive-foreground);
+  border: none;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.resetBtn:hover {
+  background: oklch(0.5 0.2 25);
+}

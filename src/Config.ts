@@ -1,0 +1,9 @@
+export const GAME_CONFIG = {
+  TOTAL_PAIRS: 26,
+  GRID_COLUMNS: 8,
+  GRID_ROWS: 7,
+  MOBILE_COLUMNS: 6,
+  MOBILE_ROWS: 9,
+  FLIP_DELAY: 1000,
+  MATCH_DELAY: 500,
+} as const;
